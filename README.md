@@ -5,7 +5,7 @@
 
 ## Links
 - **GitHub repository:** https://github.com/Vitalii73194/b03-mvc-layered-architecture
-- **YouTube recording:** - https://youtu.be/YIL2tbOzPo8
+- **YouTube recording:** https://youtu.be/YIL2tbOzPo8
 - **PowerPoint presentation:** https://github.com/Vitalii73194/b03-mvc-layered-architecture/blob/main/presentation.pptx
 
 ## Learning objectives
