@@ -1,7 +1,7 @@
 # B03 – MVC and Layered Architecture
 
 ## Authors and contributions
-- **Student ID: 73194** (GitHub: `@[Vitalii73194]`) – slide deck design, MVC and Layered Architecture theory, architectural diagrams, Java CRUD request walkthrough examples, full speaker notes, video narration, and repository setup.
+- **Student ID: 73194** (GitHub: [Vitalii73194](https://github.com/Vitalii73194)) – slide deck design, MVC and Layered Architecture theory, architectural diagrams, Java CRUD request walkthrough examples, full speaker notes, video narration, and repository setup.
 
 ## Links
 - **GitHub repository:** https://github.com/Vitalii73194/b03-mvc-layered-architecture
